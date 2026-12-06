@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ff2e63"/><stop offset=".55" stop-color="#9d4edd"/>
+    <stop offset="1" stop-color="#ffb347"/></linearGradient></defs>
+  <rect width="1024" height="1024" rx="235" fill="url(#g)"/>
+  <path d="M246 164 H174 V737 H246 M778 164 H850 V737 H778" fill="none" stroke="#ffffff" stroke-width="23"/>
+  <polygon points="307,307 410,205 614,205 717,307 512,635" fill="#ffffff"/>
+  <path d="M307 307 H717 M410 205 L512 307 L512 635 M614 205 L512 307" fill="none" stroke="#be1446" stroke-width="12"/>
+  <text x="512" y="905" text-anchor="middle" font-family="Arial,sans-serif" font-size="118" font-weight="bold" fill="#ffffff">ARA 305</text>
+</svg>
